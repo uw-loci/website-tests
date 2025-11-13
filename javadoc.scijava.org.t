@@ -15,7 +15,7 @@ Check HTTP-to-HTTPS redirect:
 Check hello access:
 
   $ curl -s https://javadoc.scijava.org/.hello
-  javadoc.scijava.org on javanese
+  javadoc.scijava.org on egyptianmau
 
 Check access to proxied content:
 

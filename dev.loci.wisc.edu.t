@@ -12,7 +12,7 @@ Check HTTP-to-HTTPS redirect:
 Check hello access:
 
   $ curl -s https://dev.loci.wisc.edu/.hello
-  dev.loci.wisc.edu on himalayan
+  dev.loci.wisc.edu on egyptianmau
 
 Check site-specific redirects:
 

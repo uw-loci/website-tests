@@ -17,4 +17,4 @@ Check hello access:
 Check front page access:
 
   $ curl -s https://maven.scijava.org | grep '<title>' | xargs
-  <title>Nexus Repository Manager</title>
+  <title>Sonatype Nexus Repository</title>

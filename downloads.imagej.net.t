@@ -61,21 +61,11 @@ Check Fiji archive links:
   fiji-stable-linux64-jdk.zip.sha1
   fiji-stable-linux64-jdk.zip.sha256
   fiji-stable-linux64-jdk.zip.sha512
-  fiji-stable-linux64-jre.zip
-  fiji-stable-linux64-jre.zip.md5
-  fiji-stable-linux64-jre.zip.sha1
-  fiji-stable-linux64-jre.zip.sha256
-  fiji-stable-linux64-jre.zip.sha512
   fiji-stable-macosx-jdk.zip
   fiji-stable-macosx-jdk.zip.md5
   fiji-stable-macosx-jdk.zip.sha1
   fiji-stable-macosx-jdk.zip.sha256
   fiji-stable-macosx-jdk.zip.sha512
-  fiji-stable-macosx-jre.zip
-  fiji-stable-macosx-jre.zip.md5
-  fiji-stable-macosx-jre.zip.sha1
-  fiji-stable-macosx-jre.zip.sha256
-  fiji-stable-macosx-jre.zip.sha512
   fiji-stable-portable-nojava.zip
   fiji-stable-portable-nojava.zip.md5
   fiji-stable-portable-nojava.zip.sha1
@@ -86,21 +76,11 @@ Check Fiji archive links:
   fiji-stable-win32-jdk.zip.sha1
   fiji-stable-win32-jdk.zip.sha256
   fiji-stable-win32-jdk.zip.sha512
-  fiji-stable-win32-jre.zip
-  fiji-stable-win32-jre.zip.md5
-  fiji-stable-win32-jre.zip.sha1
-  fiji-stable-win32-jre.zip.sha256
-  fiji-stable-win32-jre.zip.sha512
   fiji-stable-win64-jdk.zip
   fiji-stable-win64-jdk.zip.md5
   fiji-stable-win64-jdk.zip.sha1
   fiji-stable-win64-jdk.zip.sha256
   fiji-stable-win64-jdk.zip.sha512
-  fiji-stable-win64-jre.zip
-  fiji-stable-win64-jre.zip.md5
-  fiji-stable-win64-jre.zip.sha1
-  fiji-stable-win64-jre.zip.sha256
-  fiji-stable-win64-jre.zip.sha512
 
   $ "$TESTDIR/try-again.sh" curl -s https://downloads.imagej.net/fiji/latest/ | grep '<a href' | sed 's/.*<a href="\([^"]*\)">.*/\1/' | LC_COLLATE=C sort
   /fiji/
@@ -110,58 +90,38 @@ Check Fiji archive links:
   fiji-latest-linux-arm64-jdk.zip.sha1
   fiji-latest-linux-arm64-jdk.zip.sha256
   fiji-latest-linux-arm64-jdk.zip.sha512
-  fiji-latest-linux-arm64-jre.zip
-  fiji-latest-linux-arm64-jre.zip.md5
-  fiji-latest-linux-arm64-jre.zip.sha1
-  fiji-latest-linux-arm64-jre.zip.sha256
-  fiji-latest-linux-arm64-jre.zip.sha512
   fiji-latest-linux64-jdk.zip
   fiji-latest-linux64-jdk.zip.md5
   fiji-latest-linux64-jdk.zip.sha1
   fiji-latest-linux64-jdk.zip.sha256
   fiji-latest-linux64-jdk.zip.sha512
-  fiji-latest-linux64-jre.zip
-  fiji-latest-linux64-jre.zip.md5
-  fiji-latest-linux64-jre.zip.sha1
-  fiji-latest-linux64-jre.zip.sha256
-  fiji-latest-linux64-jre.zip.sha512
   fiji-latest-macos-arm64-jdk.zip
   fiji-latest-macos-arm64-jdk.zip.md5
   fiji-latest-macos-arm64-jdk.zip.sha1
   fiji-latest-macos-arm64-jdk.zip.sha256
   fiji-latest-macos-arm64-jdk.zip.sha512
-  fiji-latest-macos-arm64-jre.zip
-  fiji-latest-macos-arm64-jre.zip.md5
-  fiji-latest-macos-arm64-jre.zip.sha1
-  fiji-latest-macos-arm64-jre.zip.sha256
-  fiji-latest-macos-arm64-jre.zip.sha512
   fiji-latest-macos64-jdk.zip
   fiji-latest-macos64-jdk.zip.md5
   fiji-latest-macos64-jdk.zip.sha1
   fiji-latest-macos64-jdk.zip.sha256
   fiji-latest-macos64-jdk.zip.sha512
-  fiji-latest-macos64-jre.zip
-  fiji-latest-macos64-jre.zip.md5
-  fiji-latest-macos64-jre.zip.sha1
-  fiji-latest-macos64-jre.zip.sha256
-  fiji-latest-macos64-jre.zip.sha512
   fiji-latest-portable-nojava.zip
   fiji-latest-portable-nojava.zip.md5
   fiji-latest-portable-nojava.zip.sha1
   fiji-latest-portable-nojava.zip.sha256
   fiji-latest-portable-nojava.zip.sha512
+  fiji-latest-win-arm64-jdk.zip
+  fiji-latest-win-arm64-jdk.zip.md5
+  fiji-latest-win-arm64-jdk.zip.sha1
+  fiji-latest-win-arm64-jdk.zip.sha256
+  fiji-latest-win-arm64-jdk.zip.sha512
   fiji-latest-win64-jdk.zip
   fiji-latest-win64-jdk.zip.md5
   fiji-latest-win64-jdk.zip.sha1
   fiji-latest-win64-jdk.zip.sha256
   fiji-latest-win64-jdk.zip.sha512
-  fiji-latest-win64-jre.zip
-  fiji-latest-win64-jre.zip.md5
-  fiji-latest-win64-jre.zip.sha1
-  fiji-latest-win64-jre.zip.sha256
-  fiji-latest-win64-jre.zip.sha512
 
-  $ "$TESTDIR/try-again.sh" curl -Is https://downloads.imagej.net/fiji/latest/fiji-latest-win64-jre.zip | grep '^\(HTTP\|Content-Type\)'
+  $ "$TESTDIR/try-again.sh" curl -Is https://downloads.imagej.net/fiji/latest/fiji-latest-win64-jdk.zip | grep '^\(HTTP\|Content-Type\)'
   HTTP/1.1 200 OK\r (esc)
   Content-Type: application/zip\r (esc)
 

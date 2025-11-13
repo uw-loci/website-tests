@@ -27,14 +27,14 @@ Check blanket redirect:
 Check Ivy User-Agent (for Micro-Manager builds):
 
   $ curl -s -A Ivy http://maven.imagej.net/ | grep '<title>' | xargs
-  <title>Nexus Repository Manager</title>
+  <title>Sonatype Nexus Repository</title>
 
   $ curl -Is -A Ivy http://maven.imagej.net/nexus/foo | grep '^\(HTTP\|Location\)'
   HTTP/1.1 301 Moved Permanently\r (esc)
   Location: http://maven.imagej.net/foo\r (esc)
 
   $ curl -s -A Ivy https://maven.imagej.net/ | grep '<title>' | xargs
-  <title>Nexus Repository Manager</title>
+  <title>Sonatype Nexus Repository</title>
 
   $ curl -Is -A Ivy https://maven.imagej.net/nexus/foo | grep '^\(HTTP\|Location\)'
   HTTP/1.1 301 Moved Permanently\r (esc)

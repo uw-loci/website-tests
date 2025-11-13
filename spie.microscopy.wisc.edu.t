@@ -12,7 +12,7 @@ Check HTTP-to-HTTPS redirect:
 Check hello access:
 
   $ curl -s https://spie.microscopy.wisc.edu/.hello
-  spie.microscopy.wisc.edu on himalayan
+  spie.microscopy.wisc.edu on egyptianmau
 
 Check blanket redirect:
 

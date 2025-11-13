@@ -21,7 +21,7 @@ Check HTTP-to-HTTPS redirect:
 Check hello access:
 
   $ curl -s https://prototype.wisc.edu/.hello
-  prototype.wisc.edu on himalayan
+  prototype.wisc.edu on egyptianmau
 
 Check access to proxied content:
 
