@@ -12,12 +12,23 @@
 /User:C.TURIÈS https://imagej.net/people/cyrilturies
 /User:Rueden https://imagej.net/people/ctrueden
 /Welcome https://imagej.net/
-/Why https://imagej.net/develop/philosophy
+/Why https://scijava.org/team/philosophy/
 /awesome https://usage.imagej.net/
 /awesome/ https://usage.imagej.net/
 /awesome/foo https://usage.imagej.net/
 /mediawiki/phase3/Foo https://imagej.net/Foo
 /wiki/Foo https://imagej.net/Foo
+
+# Wiki pages that moved to scijava.org
+/contribute/governance https://scijava.org/team/governance/
+/develop/architecture https://scijava.org/components/stack/
+/develop/ci https://scijava.org/build/ci-and-releasing/
+/develop/maven-faq https://imagej.net/develop/maven
+/develop/philosophy https://scijava.org/team/philosophy/
+/develop/philosophy/ https://scijava.org/team/philosophy/
+/develop/releasing https://scijava.org/build/lifecycle/
+/develop/versioning https://scijava.org/build/versioning/
+/licensing/open-source https://scijava.org/team/open-source/
 
 # ImageJ website links
 /ImageJ.jnlp https://imagej.net/ij/ImageJ.jnlp

@@ -1,6 +1,6 @@
-/ https://imagej.net/develop/jenkins
-/foo https://imagej.net/develop/jenkins
-/job/foo https://imagej.net/develop/jenkins
+/ https://scijava.org/build/ci-and-releasing/
+/foo https://scijava.org/build/ci-and-releasing/
+/job/foo https://scijava.org/build/ci-and-releasing/
 /job/BAR https://github.com/tferr/Scripts/actions
 /job/Bio-Formats https://ci.openmicroscopy.org/view/Bio-Formats/
 /job/Bio-Formats-Fiji https://github.com/ome/bio-formats-fiji/actions
