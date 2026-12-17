@@ -15,33 +15,31 @@ Check HTTP-to-HTTPS redirect:
 Check hello access:
 
   $ curl -s https://javadoc.scijava.org/.hello
-  javadoc.scijava.org on egyptianmau
+  javadoc.scijava.org on mainecoon
 
-Check access to proxied content:
+Check front page access:
 
   $ curl -s https://javadoc.scijava.org/ | grep '<title>'
   <title>SciJava Javadoc</title>
 
+Check access to JDK docs, for the LTS versions:
+
   $ curl -s https://javadoc.scijava.org/Java8/ | grep '<title>'
-  <title>Java Platform SE 8 </title>
-
-  $ curl -s https://javadoc.scijava.org/Java9/ | grep '<title>'
-  <title>Java SE 9 &amp; JDK 9 </title>
-
-  $ curl -s https://javadoc.scijava.org/Java10/ | grep '<title>'
-  <title>Java SE 10 &amp; JDK 10 </title>
+  <title>Java SE 8 &amp; JDK 8 API</title>
 
   $ curl -s https://javadoc.scijava.org/Java11/ | grep '<title>'
-  <title>Overview (Java SE 11 &amp; JDK 11 )</title>
+  <title>Overview (Java SE 11 &amp; JDK 11 API)</title>
 
-  $ curl -s https://javadoc.scijava.org/Java12/ | grep '<title>'
-  <title>Overview (Java SE 12 &amp; JDK 12 )</title>
+  $ curl -s https://javadoc.scijava.org/Java17/ | grep '<title>'
+  <title>Overview (Java SE 17 &amp; JDK 17 API)</title>
 
-  $ curl -s https://javadoc.scijava.org/Java13/ | grep '<title>'
-  <title>Overview (Java SE 13 &amp; JDK 13 )</title>
+  $ curl -s https://javadoc.scijava.org/Java21/ | grep '<title>'
+  <title>Overview (Java SE 21 &amp; JDK 21 API)</title>
 
-  $ curl -s https://javadoc.scijava.org/Java14/ | grep '<title>'
-  <title>Overview (Java SE 14 &amp; JDK 14)</title>
+  $ curl -s https://javadoc.scijava.org/Java25/ | grep '<title>'
+  <title>Overview (Java SE 25 &amp; JDK 25 API)</title>
 
-  $ curl -s https://javadoc.scijava.org/JavaFX8/ | grep '<title>'
-  <title>JavaFX 8</title>\r (esc)
+Check site-specific redirects, including from other JDK versions to the next LTS:
+
+  $ "$TESTDIR/check-redirects.sh" "$TESTDIR/redirects-javadoc.scijava.org.txt"
+  DONE

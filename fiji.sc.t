@@ -5,12 +5,6 @@ Check IP address:
   fiji.sc mail is handled by 10 mx1.improvmx.com.
   fiji.sc mail is handled by 20 mx2.improvmx.com.
 
-Check www redirect:
-
-  $ curl -Is http://www.fiji.sc | grep '^\(HTTP\|Location\)'
-  HTTP/1.1 301 Moved Permanently\r (esc)
-  Location: http://fiji.sc/\r (esc)
-
 Check HTTP-to-HTTPS redirect:
 
   $ curl -Is http://fiji.sc/.hello | grep '^\(HTTP\|Location\)'
